@@ -25,3 +25,10 @@ pnpm-debug.log*
 # OS / editor
 .DS_Store
 *.swp
+
+# Local AI agent tooling & session continuity logs
+CONTINUITY.md
+.agents/
+.claude/
+.codex/
+.impeccable/
